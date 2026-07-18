@@ -39,3 +39,16 @@
 安装第三方依赖：
 ```bash
 pip install requests pymysql DBUtils redis
+
+## 快速开始
+
+1. **克隆项目**
+```bash
+git clone https://github.com/feng25927/BaiduJobSpider.git
+cd BaiduJobSpider
+
+
+2.注意事项
+  本项目仅作技术学习使用，请勿高频、大规模爬取目标网站，避免对服务器造成压力
+  网站接口与反爬策略可能更新，若接口失效需重新抓包调试
+  运行前请确保本地 MySQL 与 Redis 服务正常启动
